@@ -1,26 +1,31 @@
 📌 # GitHub Wiki for Tongue Drive Wheelchair
 ## 1. Home
-### Welcome to the Tongue Drive Wheelchair project! This project uses tongue movements detected by Hall Effect sensors to control a powered wheelchair, providing enhanced mobility for individuals with severe disabilities.
+   Welcome to the Tongue Drive Wheelchair project! This project uses tongue movements detected by Hall Effect sensors to control a powered wheelchair, providing enhanced mobility for individuals with severe disabilities.
 
 ## Features:
-   ### * Tongue-based wheelchair control
-   ### * Wireless communication using RF modules
-   ### * Motor control with L293D
-   ### * Microcontroller-based system
+       * Tongue-based wheelchair control
+       * Wireless communication using RF modules
+       * Motor control with L293D
+       * Microcontroller-based system
 
 ## 2. Getting Started
-## Prerequisites:
-   ###  * 80C51 Microcontroller
-###     * Hall Effect Sensor   RF Transmitter and Receiver
-###     * L293D Motor Driver
-###     * DC Motors   
-###     * Power Supply (5V and 12V)
+  ### Prerequisites:
+        * 80C51 Microcontroller
+        * Hall Effect Sensor   RF Transmitter and Receiver
+        * L293D Motor Driver
+        * DC Motors   
+        * Power Supply (5V and 12V)
 
 ## Installation:
 
 ## 1.Clone the repository:
- ''sh
- git clone https://github.com/your-username/Tongue-Drive-Wheelchair.git
+ 
+***
+
+ git clone - https://github.com/your-username/Tongue-Drive-Wheelchair.git
+
+***
+
 
 ##  2.Open the code in Keil µVision5.
     * Compile the code and generate the .hex file.
